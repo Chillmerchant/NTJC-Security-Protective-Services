@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us • North Texas Job Corps Security Academy | McKinney, TX</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@700&family=Roboto+Slab:wght@600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', system_ui, sans-serif; }
+        .heading-serif { font-family: 'Playfair Display', Georgia, serif; font-weight: 700; letter-spacing: -0.025em; }
+        .official-font { font-family: 'Roboto Slab', Georgia, serif; font-weight: 600; }
+        .nav-active { color: #003087; font-weight: 600; position: relative; }
+        .nav-active::after { content: ''; position: absolute; bottom: -2px; left: 0; width: 100%; height: 2px; background: linear-gradient(to right, #003087, #C9A227); }
+    </style>
+</head>
+<body class="bg-zinc-50 text-zinc-800">
+    <!-- NAVIGATION (identical) -->
+    <nav id="navbar" class="bg-white border-b border-zinc-200 sticky top-0 z-50 transition-all duration-300">
+        <div class="max-w-screen-2xl mx-auto px-8 py-5 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-x-3 group">
+                <img src="images/logo.png" alt="North Texas Job Corps Security Academy Logo" class="h-14 w-auto transition-transform group-hover:scale-105">
+                <div class="leading-none">
+                    <div class="font-bold text-[21px] tracking-tighter text-[#003087]">NORTH TEXAS</div>
+                    <div class="text-[10px] font-extrabold text-zinc-500 -mt-0.5 tracking-[1.3px]">JOB CORPS • MCKINNEY</div>
+                </div>
+            </a>
+            <div class="hidden md:flex items-center gap-x-8 text-sm font-medium">
+                <a href="index.html" class="hover:text-[#003087] transition-colors">Home</a>
+                <a href="about.html" class="nav-active">About Us</a>
+                <a href="gallery.html" class="hover:text-[#003087] transition-colors">Gallery</a>
+                <a href="index.html#contact" class="hover:text-[#003087] transition-colors">Contact</a>
+            </div>
+            <div class="flex items-center gap-x-3">
+                <a href="https://www.jobcorps.gov/" target="_blank" class="px-6 py-2.5 bg-[#003087] hover:bg-[#002060] text-white text-sm font-semibold rounded-full flex items-center gap-x-2 transition-all active:scale-[0.985]">Apply at Job Corps</a>
+                <button onclick="toggleMobileMenu()" class="md:hidden w-10 h-10 flex items-center justify-center text-zinc-600 hover:text-[#003087]"><i class="fa-solid fa-bars text-xl"></i></button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden border-t bg-white px-6 py-4">
+            <div class="flex flex-col gap-y-3 text-sm font-medium">
+                <a href="index.html" class="py-2 px-3 hover:bg-zinc-100 rounded-lg font-semibold">Home</a>
+                <a href="about.html" class="py-2 px-3 hover:bg-zinc-100 rounded-lg">About Us</a>
+                <a href="gallery.html" class="py-2 px-3 hover:bg-zinc-100 rounded-lg">Gallery</a>
+                <a href="index.html#contact" class="py-2 px-3 hover:bg-zinc-100 rounded-lg">Contact</a>
+                <div class="pt-3 border-t">
+                    <a href="https://www.jobcorps.gov/" target="_blank" class="block text-center py-3 bg-[#003087] text-white rounded-full font-semibold">Apply at Job Corps</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO HEADER -->
+    <div class="bg-[#003087] text-white py-16">
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-12 text-center">
+            <div class="inline-flex items-center gap-x-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-[#C9A227] to-[#E8D5A3] text-[#003087] text-xs tracking-[1.5px] font-bold mb-6"><i class="fa-solid fa-medal"></i><span>EST. 1964 • OFFICIAL JOB CORPS PROGRAM</span></div>
+            <h1 class="text-5xl md:text-6xl font-bold heading-serif tracking-tighter">About the North Texas Job Corps<br>Security Academy</h1>
+            <p class="mt-4 text-xl text-white/80 max-w-2xl mx-auto">1701 N Church St, McKinney, Texas 75069 • (972) 542-2623</p>
+        </div>
+    </div>
+
+    <!-- MISSION -->
+    <section class="max-w-screen-2xl mx-auto px-6 md:px-12 py-20">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="uppercase tracking-[3px] text-xs font-bold text-[#003087] mb-3">OUR MISSION</div>
+            <h2 class="text-4xl tracking-tighter font-bold heading-serif leading-tight">Honoring service. Forging leaders.<br>Protecting North Texas communities.</h2>
+            <div class="mt-8 text-[15px] leading-relaxed text-zinc-600 max-w-3xl mx-auto">The North Texas Job Corps Security Academy is a premier training facility dedicated to preparing young adults for rewarding careers in law enforcement, fire protection, and military service.</div>
+        </div>
+    </section>
+
+    <!-- MEET THE INSTRUCTORS -->
+    <section class="max-w-screen-2xl mx-auto px-6 md:px-12 py-16 bg-white border-t border-b border-zinc-100">
+        <div class="text-center mb-14">
+            <div class="uppercase tracking-[2.5px] text-xs font-extrabold text-[#003087]">LEADERSHIP &amp; EXPERTISE</div>
+            <h2 class="text-5xl tracking-tighter font-bold heading-serif mt-2">Meet the Instructors</h2>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+            <div class="bg-white border border-zinc-200 rounded-3xl overflow-hidden shadow-sm">
+                <div class="h-80 bg-zinc-100 relative">
+                    <img src="images/instructor-ross-hightower.jpg" alt="Instructor Ross Hightower" class="w-full h-full object-cover" onerror="this.src=''">
+                    <div class="absolute top-5 right-5 bg-[#003087] text-white text-xs font-bold px-4 py-1 rounded-full">SAFETY &amp; SECURITY INSTRUCTOR</div>
+                </div>
+                <div class="p-8">
+                    <div class="font-bold text-3xl tracking-tight">Ross Hightower</div>
+                    <div class="text-sm text-[#003087] font-semibold">SAFETY &amp; SECURITY INSTRUCTOR • 20+ years experience</div>
+                    <div class="mt-6 text-sm leading-relaxed text-zinc-600">""</div>
+                </div>
+            </div>
+            <div class="bg-white border border-zinc-200 rounded-3xl overflow-hidden shadow-sm">
+                <div class="h-80 bg-zinc-100 relative">
+                    <img src="images/instructor-allen-lane.jpg" alt="Instructor Allen Lane" class="w-full h-full object-cover" onerror="this.src=''">
+                    <div class="absolute top-5 right-5 bg-[#2E5A1C] text-white text-xs font-bold px-4 py-1 rounded-full">SAFETY &amp; SECURITY INSTRUCTOR</div>
+                </div>
+                <div class="p-8">
+                    <div class="font-bold text-3xl tracking-tight">Allen Lane</div>
+                    <div class="text-sm text-[#2E5A1C] font-semibold">SAFETY &amp; SECURITY INSTRUCTOR • Over 30 years experience</div>
+                    <div class="mt-6 text-sm leading-relaxed text-zinc-600">"Mr. Lane is an Oklahoma law enforcement professional with over 30 years of experience service in municipal, state, and federal agencies. He brings extensive background in leadership, management, and training, along with a strong commitment to developing others. As an Advanced Cerified Law Enforcement Instructor, Mr. Lane is passionate about equipping individuals with the knowledge and skills needed to maintain a safe and secure environment."</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEO -->
+    <section class="max-w-screen-2xl mx-auto px-6 md:px-12 py-20">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-10">
+                <div class="uppercase tracking-[2.5px] text-xs font-extrabold text-[#003087]">FROM OUR INSTRUCTORS</div>
+                <h2 class="text-4xl tracking-tighter font-bold heading-serif mt-2">What to Expect in the Security Trade</h2>
+            </div>
+            <div class="bg-zinc-900 rounded-3xl overflow-hidden shadow-2xl aspect-video relative">
+                <video controls class="w-full h-full object-cover" poster="https://picsum.photos/id/106/1200/630">
+                    <source src="videos/instructor-expectations.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADMISSION REQUIREMENTS -->
+    <section class="max-w-screen-2xl mx-auto px-6 md:px-12 py-16 bg-zinc-900 text-white">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-10"><div class="uppercase tracking-[3px] text-xs font-bold text-amber-400">JOIN OUR NEXT COHORT</div><h2 class="text-4xl tracking-tighter font-bold heading-serif mt-2">Admission Requirements</h2></div>
+            <div class="grid md:grid-cols-2 gap-6 text-sm">
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-8"><h4 class="font-bold text-lg mb-4 flex items-center gap-x-2"><i class="fa-solid fa-user-check text-emerald-400"></i> Basic Eligibility</h4><ul class="space-y-3 text-white/80"><li class="flex gap-3"><span class="text-emerald-400 mt-1">•</span> Age 18–24</li><li class="flex gap-3"><span class="text-emerald-400 mt-1">•</span> U.S. citizen or legal permanent resident</li><li class="flex gap-3"><span class="text-emerald-400 mt-1">•</span> High school diploma / GED</li><li class="flex gap-3"><span class="text-emerald-400 mt-1">•</span> SSN &amp; State Issued ID</li></ul></div>
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-8"><h4 class="font-bold text-lg mb-4 flex items-center gap-x-2"><i class="fa-solid fa-clipboard-check text-emerald-400"></i> Security Academy Specific</h4><ul class="space-y-3 text-white/80"><li class="flex gap-3"><span class="text-emerald-400 mt-1">•</span> Pass background check &amp; drug screening</li><li class="flex gap-3"><span class="text-emerald-400 mt-1">•</span> Physical agility assessment</li><li class="flex gap-3"><span class="text-emerald-400 mt-1">•</span> Ability to receive and comply with orders</li></ul></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PARTNERS -->
+    <section class="max-w-screen-2xl mx-auto px-6 md:px-12 py-20">
+        <div class="text-center mb-12"><div class="uppercase tracking-[2.5px] text-xs font-extrabold text-[#003087]">WORK-BASED LEARNING</div><h2 class="text-4xl tracking-tighter font-bold heading-serif mt-2">Our Third-Party Security Agency Partners</h2></div>
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 max-w-5xl mx-auto">
+            <div class="bg-white border border-zinc-200 rounded-2xl p-6 flex items-center gap-x-4 shadow-sm"><div class="w-12 h-12 bg-zinc-100 rounded-xl flex items-center justify-center flex-shrink-0"><i class="fa-solid fa-building text-2xl text-zinc-400"></i></div><div><div class="font-semibold">Andy Frain</div></div></div>
+            <div class="bg-white border border-zinc-200 rounded-2xl p-6 flex items-center gap-x-4 shadow-sm"><div class="w-12 h-12 bg-zinc-100 rounded-xl flex items-center justify-center flex-shrink-0"><i class="fa-solid fa-building text-2xl text-zinc-400"></i></div><div><div class="font-semibold"></div></div></div>
+            <div class="bg-white border border-zinc-200 rounded-2xl p-6 flex items-center gap-x-4 shadow-sm"><div class="w-12 h-12 bg-zinc-100 rounded-xl flex items-center justify-center flex-shrink-0"><i class="fa-solid fa-building text-2xl text-zinc-400"></i></div><div><div class="font-semibold"></div></div></div>
+            <div class="bg-white border border-zinc-200 rounded-2xl p-6 flex items-center gap-x-4 shadow-sm"><div class="w-12 h-12 bg-zinc-100 rounded-xl flex items-center justify-center flex-shrink-0"><i class="fa-solid fa-building text-2xl text-zinc-400"></i></div><div><div class="font-semibold"></div></div></div>
+            <div class="bg-white border border-zinc-200 rounded-2xl p-6 flex items-center gap-x-4 shadow-sm"><div class="w-12 h-12 bg-zinc-100 rounded-xl flex items-center justify-center flex-shrink-0"><i class="fa-solid fa-shield-halved text-2xl text-[#003087]"></i></div><div><div class="font-semibold"></div></div></div>
+            <div class="bg-white border border-zinc-200 rounded-2xl p-6 flex items-center gap-x-4 shadow-sm"><div class="w-12 h-12 bg-zinc-100 rounded-xl flex items-center justify-center flex-shrink-0"><i class="fa-solid fa-fire-extinguisher text-2xl text-[#C8102E]"></i></div><div><div class="font-semibold"></div></div></div>
+        </div>
+    </section>
+
+    <!-- MAP & FLOORPLAN -->
+    <section class="max-w-screen-2xl mx-auto px-6 md:px-12 pb-20">
+        <div class="grid lg:grid-cols-2 gap-8">
+            <div>
+                <div class="uppercase tracking-[2.5px] text-xs font-extrabold text-[#003087] mb-3">OUR CAMPUS</div>
+                <h3 class="text-3xl font-bold tracking-tight mb-4">1701 N Church St, McKinney, TX 75069</h3>
+                <div class="rounded-3xl overflow-hidden border border-zinc-200 shadow-xl">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d3337.801111227417!2d-96.618888!3d33.21931000000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMzPCsDEzJzA5LjUiTiA5NsKwMzcnMDguMCJX!5e0!3m2!1sen!2sus!4v1777127646911!5m2!1sen!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+            <div>
+                <div class="uppercase tracking-[2.5px] text-xs font-extrabold text-[#003087] mb-3">FACILITIES</div>
+                <h3 class="text-3xl font-bold tracking-tight mb-4">Security Academy Floorplan</h3>
+                <div class="bg-white border border-zinc-200 rounded-3xl p-4 shadow-xl h-[380px] flex items-center justify-center relative overflow-hidden">
+                    <img src="images/floorplan.png" alt="Floorplan" class="max-h-full max-w-full object-contain rounded-2xl" onerror="this.outerHTML='<div class=\'text-center p-8\'><i class=\'fa-solid fa-map text-6xl text-zinc-300 mb-4\'></i><div class=\'font-semibold text-lg\'>Floorplan Image</div><div class=\'text-sm text-zinc-500 mt-2\'>Place your image as images/floorplan.jpg</div></div>'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-zinc-950 text-zinc-400 py-10 text-xs">
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-12 text-center">
+            <div class="flex items-center justify-center gap-x-3 mb-3"><div class="w-8 h-8 bg-white/10 rounded-lg flex items-center justify-center"><i class="fa-solid fa-shield-halved text-white"></i></div><span class="font-bold text-white tracking-tighter">North Texas Job Corps Security Academy • McKinney</span></div>
+            <div>© 2026 All Rights Reserved. A proud U.S. Department of Labor Job Corps program. | (972) 542-2623</div>
+        </div>
+    </footer>
+
+    <script>
+        function initTailwind() { return tailwind.config = { content: ["./**/*.{html,js}"] }; }
+        function toggleMobileMenu() { document.getElementById('mobile-menu').classList.toggle('hidden'); }
+        window.onload = () => { initTailwind(); console.log('%c✅ About Us page fully loaded', 'color:#003087; font-size:11px'); };
+    </script>
+</body>
+</html>

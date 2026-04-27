@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery • North Texas Job Corps Security Academy | McKinney, TX</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@700&family=Roboto+Slab:wght@600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', system_ui, sans-serif; }
+        .heading-serif { font-family: 'Playfair Display', Georgia, serif; font-weight: 700; letter-spacing: -0.025em; }
+        .gallery-item { break-inside: avoid; margin-bottom: 1.5rem; position: relative; overflow: hidden; border-radius: 16px; box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.15); transition: all 0.3s ease; cursor: pointer; }
+        .gallery-item:hover { transform: scale(1.015); box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.2); }
+        .gallery-item img { width: 100%; height: auto; display: block; transition: transform 0.5s ease; }
+        .gallery-item:hover img { transform: scale(1.08); }
+        .gallery-overlay { position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(0,48,135,0.88), transparent); padding: 1.25rem 1rem 0.75rem; color: white; transform: translateY(100%); transition: transform 0.4s cubic-bezier(0.32,0.72,0,1); }
+        .gallery-item:hover .gallery-overlay { transform: translateY(0); }
+        .masonry-grid { column-count: 1; column-gap: 1.5rem; }
+        @media (min-width: 768px) { .masonry-grid { column-count: 2; } }
+        @media (min-width: 1024px) { .masonry-grid { column-count: 3; } }
+    </style>
+</head>
+<body class="bg-zinc-50 text-zinc-800">
+    <!-- NAVIGATION -->
+    <nav id="navbar" class="bg-white border-b border-zinc-200 sticky top-0 z-50 transition-all duration-300">
+        <div class="max-w-screen-2xl mx-auto px-8 py-5 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-x-3 group">
+                <img src="images/logo.png" alt="North Texas Job Corps Security Academy Logo" class="h-14 w-auto transition-transform group-hover:scale-105">
+                <div class="leading-none">
+                    <div class="font-bold text-[21px] tracking-tighter text-[#003087]">NORTH TEXAS</div>
+                    <div class="text-[10px] font-extrabold text-zinc-500 -mt-0.5 tracking-[1.3px]">JOB CORPS • MCKINNEY</div>
+                </div>
+            </a>
+            <div class="hidden md:flex items-center gap-x-8 text-sm font-medium">
+                <a href="index.html" class="hover:text-[#003087] transition-colors">Home</a>
+                <a href="about.html" class="hover:text-[#003087] transition-colors">About Us</a>
+                <a href="gallery.html" class="nav-active">Gallery</a>
+                <a href="index.html#contact" class="hover:text-[#003087] transition-colors">Contact</a>
+            </div>
+            <div class="flex items-center gap-x-3">
+                <a href="https://www.jobcorps.gov/" target="_blank" class="px-6 py-2.5 bg-[#003087] hover:bg-[#002060] text-white text-sm font-semibold rounded-full flex items-center gap-x-2 transition-all active:scale-[0.985]">Apply at Job Corps</a>
+                <button onclick="toggleMobileMenu()" class="md:hidden w-10 h-10 flex items-center justify-center text-zinc-600 hover:text-[#003087]"><i class="fa-solid fa-bars text-xl"></i></button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden border-t bg-white px-6 py-4">
+            <div class="flex flex-col gap-y-3 text-sm font-medium">
+                <a href="index.html" class="py-2 px-3 hover:bg-zinc-100 rounded-lg font-semibold">Home</a>
+                <a href="about.html" class="py-2 px-3 hover:bg-zinc-100 rounded-lg">About Us</a>
+                <a href="gallery.html" class="py-2 px-3 hover:bg-zinc-100 rounded-lg">Gallery</a>
+                <a href="index.html#contact" class="py-2 px-3 hover:bg-zinc-100 rounded-lg">Contact</a>
+                <div class="pt-3 border-t">
+                    <a href="https://www.jobcorps.gov/" target="_blank" class="block text-center py-3 bg-[#003087] text-white rounded-full font-semibold">Apply at Job Corps</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- GALLERY HEADER -->
+    <div class="bg-[#003087] text-white py-16">
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-12 text-center">
+            <div class="inline-flex items-center gap-x-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-[#C9A227] to-[#E8D5A3] text-[#003087] text-xs tracking-[1.5px] font-bold mb-6"><i class="fa-solid fa-images"></i><span>13 MOMENTS OF EXCELLENCE</span></div>
+            <h1 class="text-5xl md:text-6xl font-bold heading-serif tracking-tighter">Training in Action</h1>
+        </div>
+    </div>
+
+    <!-- MASONRY GALLERY -->
+    <section class="max-w-screen-2xl mx-auto px-6 md:px-12 py-16">
+        <div id="masonry-grid" class="masonry-grid max-w-[1320px] mx-auto"></div>
+    </section>
+
+    <footer class="bg-zinc-950 text-zinc-400 py-10 text-xs">
+        <div class="max-w-screen-2xl mx-auto px-6 md:px-12 text-center">
+            <div class="flex items-center justify-center gap-x-3 mb-3"><div class="w-8 h-8 bg-white/10 rounded-lg flex items-center justify-center"><i class="fa-solid fa-shield-halved text-white"></i></div><span class="font-bold text-white tracking-tighter">North Texas Job Corps Security Academy • McKinney</span></div>
+            <div>© 2026 All Rights Reserved. A proud U.S. Department of Labor Job Corps program.</div>
+        </div>
+    </footer>
+
+    <!-- Gallery Modal -->
+    <div id="gallery-modal" onclick="if(event.target.id==='gallery-modal')hideGalleryModal()" class="hidden fixed inset-0 bg-black/90 z-[100] flex items-center justify-center p-4">
+        <div onclick="event.stopImmediatePropagation()" class="max-w-5xl w-full bg-white rounded-3xl overflow-hidden shadow-2xl relative">
+            <button onclick="hideGalleryModal()" class="absolute top-5 right-5 z-30 w-11 h-11 bg-black/70 hover:bg-black text-white flex items-center justify-center rounded-full transition text-2xl">×</button>
+            
+            <!-- Image area with SUB-CAROUSEL navigation (multiple related pictures per modal) -->
+            <div id="modal-image-container" class="relative">
+                <img id="modal-image" class="w-full max-h-[68vh] object-cover" alt="">
+                
+                <!-- Sub-carousel arrows (shown only when the current moment has multiple photos) -->
+                <button id="modal-prev-sub" onclick="prevSubImage()" 
+                        class="absolute left-4 md:left-8 top-1/2 -translate-y-1/2 bg-black/60 hover:bg-black/80 text-white w-11 h-11 md:w-12 md:h-12 flex items-center justify-center rounded-2xl text-3xl transition-all active:scale-95 shadow-lg z-20">
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <button id="modal-next-sub" onclick="nextSubImage()" 
+                        class="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 bg-black/60 hover:bg-black/80 text-white w-11 h-11 md:w-12 md:h-12 flex items-center justify-center rounded-2xl text-3xl transition-all active:scale-95 shadow-lg z-20">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+                
+                <!-- Sub-carousel counter -->
+                <div id="sub-counter" class="absolute bottom-6 left-1/2 -translate-x-1/2 bg-black/70 text-white text-xs font-semibold px-4 py-2 rounded-3xl flex items-center gap-x-1.5 shadow-inner z-20 hidden">
+                    <span id="current-sub-num">1</span>
+                    <span class="opacity-75">of</span>
+                    <span id="total-sub-num">1</span>
+                </div>
+            </div>
+            
+            <div class="p-8 md:p-10">
+                <div id="modal-badge" class="inline-block px-4 py-1 rounded-full text-xs font-bold tracking-widest mb-3"></div>
+                <h3 id="modal-title" class="text-4xl font-bold tracking-tight text-zinc-900"></h3>
+                <p id="modal-description" class="mt-4 text-zinc-600 leading-relaxed text-[15px]"></p>
+                <div class="mt-8 pt-6 border-t flex items-start gap-x-4 text-sm"><div class="font-semibold text-[#003087] flex-shrink-0">Significance:</div><div id="modal-significance" class="text-zinc-500"></div></div>
+                
+                <!-- Main navigation between the 13 moments -->
+                <div class="flex justify-between items-center mt-10 pt-6 border-t text-sm font-medium">
+                    <button onclick="prevMainItem()" 
+                            class="flex items-center gap-x-2 text-zinc-500 hover:text-[#003087] transition-colors">
+                        <i class="fa-solid fa-chevron-left"></i>
+                        <span>Previous Moment</span>
+                    </button>
+                    
+                    <div class="text-center">
+                        <span id="main-counter" class="text-xs font-semibold text-zinc-400">Moment 1 of 13</span>
+                    </div>
+                    
+                    <button onclick="nextMainItem()" 
+                            class="flex items-center gap-x-2 text-zinc-500 hover:text-[#003087] transition-colors">
+                        <span>Next Moment</span>
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const galleryData = [
+            {
+                id:1,
+                title:"Security & Protective Services Building",
+                badge:"SECURITY TRADE BUILDING",
+                badgeColor:"bg-[#003087] text-white",
+                images:[
+                    "images/gallery-01.png",
+                    "images/gallery-01-2.png",
+                    "images/gallery-01-3.png",
+                    "images/gallery-01-4.png"
+                ],
+                desc:"This is where we spend every day learning the curriculum and learning to be a professional security officer.",
+                significance:"Tip of the spear; better than the rest."
+            },
+            {id:2,title:"",badge:"THE DECK",badgeColor:"bg-[#003087] text-white",images:["images/gallery-02.png"],desc:"",significance:""},
+            {id:3,title:"",badge:"JOB CORPS SECURITY ACADEMY",badgeColor:"bg-[#003087] text-white",images:["images/gallery-03.png"],desc:"",significance:""},
+            {id:4,title:"",badge:"COMPUTERS",badgeColor:"bg-[#003087] text-white",images:["images/gallery-04.png"],desc:"",significance:""},
+            {id:5,title:"",badge:"INSTRUCTOR ALLEN'S OFFICE",badgeColor:"bg-[#003087] text-white",images:["images/gallery-05.png"],desc:"",significance:""},
+            {id:6,title:"",badge:"INSTRUCTOR HIGHTOWER'S OFFICE",badgeColor:"bg-[#003087] text-white",images:["images/gallery-06.png"],desc:"",significance:""},
+            {id:7,title:"",badge:"CLASSROOM",badgeColor:"bg-[#003087] text-white",images:["images/gallery-07.png"],desc:"",significance:""},
+            {id:8,title:"",badge:"INSTRUCTOR HIGHTOWER'S FRONT DESK",badgeColor:"bg-[#003087] text-white",images:["images/gallery-08.png"],desc:"",significance:""},
+            {id:9,title:"",badge:"OPSTACLE COURSE",badgeColor:"bg-[#003087] text-white",images:["images/gallery-09.png"],desc:"",significance:""},
+            {id:10,title:"",badge:"TRADE ROW",badgeColor:"bg-[#003087] text-white",images:["images/gallery-10.png"],desc:"",significance:""},
+            {id:11,title:"",badge:"FORMAL FORMATION",badgeColor:"bg-[#003087] text-white",images:["images/gallery-11.png"],desc:"",significance:""},
+            {id:12,title:"",badge:"INSTRUCTOR HIGHTOWER",badgeColor:"bg-[#003087] text-white",images:["images/gallery-12.png"],desc:"",significance:""},
+            {id:13,title:"",badge:"INSTRUCTOR ALLEN",badgeColor:"bg-[#003087] text-white",images:["images/gallery-13.png"],desc:"",significance:""}
+        ];
+
+        let currentMainIndex = 0;
+        let currentSubIndex = 0;
+
+        function renderGallery() {
+            const container = document.getElementById('masonry-grid');
+            container.innerHTML = '';
+            galleryData.forEach((item, index) => {
+                const div = document.createElement('div');
+                div.className = 'gallery-item';
+                div.innerHTML = `<img src="${item.images[0]}" alt="${item.title}" onerror="this.src='';this.onerror=null;"><div class="gallery-overlay"><div class="font-semibold text-sm">${item.title}</div><div class="text-xs opacity-75">${item.badge}</div></div>`;
+                div.onclick = () => showGalleryModal(index);
+                container.appendChild(div);
+            });
+        }
+
+        function updateModal() {
+            const item = galleryData[currentMainIndex];
+            const src = item.images[currentSubIndex];
+            
+            document.getElementById('modal-image').src = src;
+            document.getElementById('modal-title').textContent = item.title || '';
+            document.getElementById('modal-description').textContent = item.desc || '';
+            document.getElementById('modal-significance').textContent = item.significance || '';
+            
+            const badgeEl = document.getElementById('modal-badge');
+            badgeEl.textContent = item.badge;
+            badgeEl.className = `inline-block px-4 py-1 rounded-full text-xs font-bold tracking-widest mb-3 ${item.badgeColor}`;
+            
+            // Main moment counter
+            document.getElementById('main-counter').textContent = `Moment ${currentMainIndex + 1} of ${galleryData.length}`;
+            
+            // Sub-carousel (related photos for this moment)
+            const hasMultiple = item.images.length > 1;
+            const prevSubBtn = document.getElementById('modal-prev-sub');
+            const nextSubBtn = document.getElementById('modal-next-sub');
+            const subCounter = document.getElementById('sub-counter');
+            
+            if (hasMultiple) {
+                prevSubBtn.style.display = 'flex';
+                nextSubBtn.style.display = 'flex';
+                subCounter.classList.remove('hidden');
+                document.getElementById('current-sub-num').textContent = currentSubIndex + 1;
+                document.getElementById('total-sub-num').textContent = item.images.length;
+            } else {
+                prevSubBtn.style.display = 'none';
+                nextSubBtn.style.display = 'none';
+                subCounter.classList.add('hidden');
+            }
+        }
+
+        function showGalleryModal(index) {
+            currentMainIndex = index;
+            currentSubIndex = 0;
+            updateModal();
+            const modal = document.getElementById('gallery-modal');
+            modal.classList.remove('hidden'); 
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function hideGalleryModal() {
+            const modal = document.getElementById('gallery-modal');
+            modal.classList.remove('flex'); 
+            modal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        // Sub-carousel navigation (flips between related pictures for the CURRENT modal item)
+        function nextSubImage() {
+            const item = galleryData[currentMainIndex];
+            currentSubIndex = (currentSubIndex + 1) % item.images.length;
+            updateModal();
+        }
+
+        function prevSubImage() {
+            const item = galleryData[currentMainIndex];
+            currentSubIndex = (currentSubIndex - 1 + item.images.length) % item.images.length;
+            updateModal();
+        }
+
+        // Main navigation (switches between the 13 moments / groups)
+        function nextMainItem() {
+            currentMainIndex = (currentMainIndex + 1) % galleryData.length;
+            currentSubIndex = 0;
+            updateModal();
+        }
+
+        function prevMainItem() {
+            currentMainIndex = (currentMainIndex - 1 + galleryData.length) % galleryData.length;
+            currentSubIndex = 0;
+            updateModal();
+        }
+
+        function toggleMobileMenu() { 
+            document.getElementById('mobile-menu').classList.toggle('hidden'); 
+        }
+
+        window.onload = () => {
+            renderGallery();
+            console.log('%c✅ Gallery page with 13 moments + sub-carousels (multiple related photos per modal) fully loaded', 'color:#003087; font-size:11px');
+        };
+    </script>
+</body>
+</html>
